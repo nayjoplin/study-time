@@ -1,0 +1,27 @@
+{
+  "name": "study-time",
+  "version": "1.0.0",
+  "description": "A platform for time management, study organization, and academic and professional development in the field of technology.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "css:build": "tailwindcss -i ./src/main/frontend/input.css -o ./src/main/resources/static/css/output.css --minify",
+    "css:watch": "tailwindcss -i ./src/main/frontend/input.css -o ./src/main/resources/static/css/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nayjoplin/study-time.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nayjoplin/study-time/issues"
+  },
+  "homepage": "https://github.com/nayjoplin/study-time#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

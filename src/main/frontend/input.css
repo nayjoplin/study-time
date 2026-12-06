@@ -1,0 +1,14 @@
+@import "tailwindcss" source(none);
+
+@source "../resources/templates";
+@source "../resources/static";
+
+@theme {
+    --color-primary: #8961f5;
+    --color-primary-dark: #7048d9;
+    --color-lavender: #ddd5f5;
+    --color-accent: #E9A0E8;
+    --color-surface: #f7f7fa;
+    --color-ink: #252530;
+    --color-muted: #96939f;
+}

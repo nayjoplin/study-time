@@ -3,11 +3,12 @@ package com.studytime.controller;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 
-@Controller 
+@Controller
 public class DashboardController {
 
     @GetMapping({"/", "/dashboard"})
-    public String Dashboard() {
-        return "dashboard"; // This will return the dashboard.html view
+    public String dashboard() {
+        return "dashboard";
     }
+
 }

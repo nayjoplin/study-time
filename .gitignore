@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+ #Frontend dependencies
+node_modules/
+npm-debug.log*
